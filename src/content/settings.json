@@ -1,0 +1,21 @@
+{
+  "city": { "kk": "Астана", "ru": "Астана" },
+  "districts": [
+    { "id": "esil", "kk": "Есіл ауданы", "ru": "Есильский район", "lat": 51.128, "lng": 71.43 },
+    { "id": "almaty", "kk": "Алматы ауданы", "ru": "район Алматы", "lat": 51.15, "lng": 71.485 },
+    { "id": "saryarka", "kk": "Сарыарқа ауданы", "ru": "район Сарыарка", "lat": 51.182, "lng": 71.405 },
+    { "id": "baikonyr", "kk": "Байқоңыр ауданы", "ru": "район Байконур", "lat": 51.163, "lng": 71.447 },
+    { "id": "nura", "kk": "Нұра ауданы", "ru": "район Нура", "lat": 51.09, "lng": 71.4 }
+  ],
+  "fuelPricePerLiter": 250,
+  "fuelLitersPer100km": 9,
+  "busFare": 110,
+  "avgCarSpeedKmh": 28,
+  "avgBusSpeedKmh": 16,
+  "courierBase": 900,
+  "courierPerKm": 120,
+  "contactPhone": "+7 700 000 00 00",
+  "contactEmail": "hello@maman.ai",
+  "whatsapp": "77000000000",
+  "instagram": "maman.ai"
+}
