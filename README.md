@@ -26,7 +26,9 @@ npm run dev                  # http://localhost:3000/kk
 
 ## Деректер
 
-- Өтінімдер: `.data/leads.json`; диагноздар (тек мәтін, фотосыз): `.data/diagnoses/`; CMS өзгерістері: `.data/content-*.json`.
-- Файлға жазу бір серверге ғана жарайды. Serverless хостингте (Vercel т.б.) дерекқорға (Postgres/Redis) көшіру керек.
-- Rate limit жадта сақталады. Бірнеше инстанста Redis қажет.
+- Vercel-де (және `KV_REST_API_URL`/`KV_REST_API_TOKEN` берілсе) барлығы **Upstash Redis**-те сақталады (`maman:leads.json`, `maman:diagnoses/*`, `maman:content-*.json`). Redis Vercel Marketplace арқылы қосылған (`maman-redis`).
+- Redis кілттері жоқ болса — `.data/` папкасындағы файлдарға (жергілікті әзірлеу үшін).
+- Назар аударыңыз: `vercel env pull` кейін `.env.local` production Redis-ке қосылады, жергілікті тесттер нақты дерекқорға жазады.
+- Диагноздар тек мәтін түрінде сақталады, фотолар сақталмайды.
+- Rate limit жадта сақталады (әр инстансқа бөлек).
 - Мамандар тізімі (`src/lib/masters.ts`) демо деректер: іске қосар алдында нақты, тексерілген мамандармен ауыстырыңыз.
